@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Kyoshi
 - 👀 I’m interested in Python
 - 🌱 I’m currently learning Python
-- 📫 You Can reach me by my discord server: https://discord.gg/WPEKeMPvbS
+- 📫 You Can reach me by my discord server: [https://discord.gg/WPEKeMPvbS](https://discord.gg/CUshpPdyhR)
 
 - This Program is a Simple Calculator Using Python and Kivy.
 
